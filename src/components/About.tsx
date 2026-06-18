@@ -51,7 +51,7 @@ const About = () => {
             <div className="from-muted/60 to-muted relative h-72 w-64 overflow-hidden rounded-3xl border border-white/10 bg-linear-to-br shadow-2xl sm:h-80 sm:w-72">
               <div className="flex h-full w-full flex-col items-center justify-center gap-3">
                 <div className="flex h-20 w-20 items-center justify-center rounded-full bg-linear-to-br from-blue-500 via-violet-500 to-pink-500 text-3xl font-extrabold text-white shadow-lg">
-                  SR1
+                  SR
                 </div>
 
                 <span className="text-muted-foreground text-sm tracking-widest uppercase">

@@ -32,8 +32,16 @@ const SKILL_CATEGORIES = [
         img: "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg",
       },
       {
-        name: "CSS3",
-        img: "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg",
+        name: "shadcn UI",
+        img: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR9GEsbJiw1BDVb3qj40SgtXE85fwEVThP3EA5UFv06aw&s",
+      },
+      {
+        name: "RHF",
+        img: "https://cdn.simpleicons.org/reacthookform/EC5990",
+      },
+      {
+        name: "Zod",
+        img: "https://cdn.simpleicons.org/zod",
       },
     ],
   },
@@ -45,16 +53,24 @@ const SKILL_CATEGORIES = [
         img: "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nodejs/nodejs-original.svg",
       },
       {
-        name: "Express",
-        img: "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/express/express-original.svg",
+        name: "Fastify",
+        img: "https://cdn.jsdelivr.net/gh/callback-io/allogo@main/public/logos/fastify/icon.svg",
       },
       {
         name: "GraphQL",
         img: "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/graphql/graphql-plain.svg",
       },
       {
-        name: "Python",
-        img: "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg",
+        name: "Directus",
+        img: "https://cdn.simpleicons.org/directus",
+      },
+      {
+        name: "BetterAuth",
+        img: "https://cdn.simpleicons.org/betterauth",
+      },
+      {
+        name: "Argon2",
+        img: "https://argon2.online/images/argon2-esse-tools-logo-square.svg",
       },
     ],
   },
@@ -66,8 +82,8 @@ const SKILL_CATEGORIES = [
         img: "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/postgresql/postgresql-original.svg",
       },
       {
-        name: "MongoDB",
-        img: "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mongodb/mongodb-original.svg",
+        name: "My SQL",
+        img: "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mysql/mysql-original.svg",
       },
       {
         name: "Prisma",
@@ -82,8 +98,8 @@ const SKILL_CATEGORIES = [
         img: "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg",
       },
       {
-        name: "Linux",
-        img: "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/linux/linux-original.svg",
+        name: "Github",
+        img: "https://cdn.jsdelivr.net/gh/simple-icons/simple-icons/icons/github.svg",
       },
     ],
   },
@@ -163,7 +179,7 @@ const Skills = () => {
               </div>
 
               {/* Skill cards */}
-              <div className="flex flex-wrap gap-4">
+              <div className="flex flex-wrap justify-center gap-4 sm:justify-start">
                 {cat.skills.map((skill, si) => (
                   <motion.div
                     key={skill.name}
