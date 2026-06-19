@@ -1,9 +1,9 @@
 "use client";
-
 import { motion } from "motion/react";
 import { Badge, ExternalLink, Github } from "lucide-react";
 import { Card, CardContent } from "./shadcnui/card";
 import { Button } from "./shadcnui/button";
+import Image from "next/image";
 
 const PROJECTS = [
   {
@@ -135,7 +135,9 @@ const Projects = () => {
               transition={{ duration: 0.5, ease: "easeOut", delay: i * 0.08 }}>
               <Card className="group overflow-hidden rounded-2xl p-0 drop-shadow-md transition-transform duration-300 hover:-translate-y-1 hover:shadow-xl">
                 <div className="relative h-44 w-full overflow-hidden">
-                  <img
+                  <Image
+                    width={100}
+                    height={100}
                     src={project.img}
                     alt={project.title}
                     className="h-full w-full object-cover transition-transform duration-500 group-hover:scale-105"

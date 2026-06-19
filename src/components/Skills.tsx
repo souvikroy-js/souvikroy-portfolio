@@ -2,6 +2,7 @@
 
 import { motion } from "motion/react";
 import { Card, CardContent } from "./shadcnui/card";
+import Image from "next/image";
 
 const SKILL_CATEGORIES = [
   {
@@ -82,7 +83,7 @@ const SKILL_CATEGORIES = [
         img: "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/postgresql/postgresql-original.svg",
       },
       {
-        name: "My SQL",
+        name: "MySQL",
         img: "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mysql/mysql-original.svg",
       },
       {
@@ -195,9 +196,11 @@ const Skills = () => {
                     <Card className="w-25 rounded-2xl py-3 drop-shadow-md">
                       <CardContent className="flex flex-col items-center justify-center">
                         <div className="h-14 w-14">
-                          <img
+                          <Image
                             src={skill.img}
                             alt={skill.name}
+                            width={100}
+                            height={100}
                             className="h-full w-full object-contain"
                           />
                         </div>

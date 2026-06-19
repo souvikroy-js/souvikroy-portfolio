@@ -18,8 +18,10 @@ const Header = () => {
   const [active, setActive] = useState<string>("");
 
   // Shadow/border on scroll
+
   useEffect(() => {
     const onScroll = () => setScrolled(window.scrollY > 10);
+    onScroll(); // sync initial state with current scroll position
     window.addEventListener("scroll", onScroll, { passive: true });
     return () => window.removeEventListener("scroll", onScroll);
   }, []);
@@ -27,12 +29,19 @@ const Header = () => {
   // Highlight active section
   useEffect(() => {
     const observers: IntersectionObserver[] = [];
+    const visible = new Set<string>();
     NAV_LINKS.forEach(({ id }) => {
       const el = document.getElementById(id);
       if (!el) return;
       const obs = new IntersectionObserver(
         ([entry]) => {
-          if (entry.isIntersecting) setActive(id);
+          if (entry.isIntersecting) {
+            visible.add(id);
+            setActive(id);
+          } else {
+            visible.delete(id);
+            if (visible.size === 0) setActive("");
+          }
         },
         { threshold: 0.4 },
       );

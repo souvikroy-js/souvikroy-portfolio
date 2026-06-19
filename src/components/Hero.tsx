@@ -80,8 +80,6 @@ function useTypewriter(roles: string[]) {
       if (timer.current) clearTimeout(timer.current);
     };
   }, [displayed, deleting, roleIndex, roles]);
-  //                                   ↑ roles is a prop so it belongs here,
-  //                                     TYPEWRITER is module-level so it doesn't
 
   return displayed; // only expose what the component needs
 }
@@ -225,6 +223,11 @@ export default function Hero() {
           transition={{ duration: 0.7, ease: "easeOut", delay: 0.4 }}
           className="mb-10 flex flex-wrap justify-center gap-3">
           <Button
+            onClick={() =>
+              document.getElementById("projects")?.scrollIntoView({
+                behavior: "smooth",
+              })
+            }
             size="lg"
             className="rounded-full px-8 font-medium tracking-wide shadow-md">
             View Projects
@@ -234,6 +237,9 @@ export default function Hero() {
             />
           </Button>
           <Button
+            onClick={() =>
+              window.open("/cv.pdf", "_blank", "noopener,noreferrer")
+            }
             size="lg"
             variant="outline"
             className="rounded-full px-8 font-medium tracking-wide">
