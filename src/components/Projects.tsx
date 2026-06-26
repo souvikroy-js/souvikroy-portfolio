@@ -1,37 +1,37 @@
 "use client";
+import { ExternalLink, Github } from "lucide-react";
 import { motion } from "motion/react";
-import { Badge, ExternalLink, Github } from "lucide-react";
-import { Card, CardContent } from "./shadcnui/card";
-import { Button } from "./shadcnui/button";
 import Image from "next/image";
+import { Button } from "./shadcnui/button";
+import { Card, CardContent } from "./shadcnui/card";
 
 const PROJECTS = [
   {
-    title: "E-Commerce Platform",
+    title: "Wallpaper Studio App",
     description:
-      "A full-stack e-commerce app with cart, auth, and payment integration built with Next.js and Prisma.",
+      "Built a Wallpaper App with user authentication and full CRUD features for wallpapers and user management, featuring a clean and responsive interface.",
     tags: ["Next.js", "TypeScript", "Prisma", "PostgreSQL", "Stripe"],
     img: "https://images.unsplash.com/photo-1556742049-0cfed4f6a45d?w=600&q=80",
     liveUrl: "#",
-    githubUrl: "#",
+    githubUrl: "https://github.com/souvikroy-js/wallpaper-studio-app-fullstack",
   },
   {
-    title: "AI Chat Application",
+    title: "Job Portal",
     description:
-      "Real-time AI chat interface with streaming responses, conversation history, and markdown rendering.",
+      "A full-stack Job Portal where admins manage job postings through approval workflows, and job seekers can browse and apply for jobs.",
     tags: ["React", "Node.js", "OpenAI", "Socket.io", "MongoDB"],
     img: "https://images.unsplash.com/photo-1677442135703-1787eea5ce01?w=600&q=80",
     liveUrl: "#",
-    githubUrl: "#",
+    githubUrl: "https://github.com/souvikroy-js/job-portal",
   },
   {
-    title: "Dev Dashboard",
+    title: "Registration Management System",
     description:
-      "A personal developer dashboard with GitHub stats, task tracking, and bookmarks — all in one place.",
+      "A registration portal with secure user authentication, allowing users to log in, complete registrations, and generate a unique registration number.",
     tags: ["Next.js", "Tailwind CSS", "shadcn/ui", "GitHub API"],
     img: "https://images.unsplash.com/photo-1551288049-bebda4e38f71?w=600&q=80",
     liveUrl: "#",
-    githubUrl: "#",
+    githubUrl: "https://github.com/souvikroy-js/user-registration-portal",
   },
   {
     title: "Blog CMS",
@@ -143,7 +143,17 @@ const Projects = () => {
                     className="h-full w-full object-cover transition-transform duration-500 group-hover:scale-105"
                   />
                   <div className="absolute inset-0 bg-linear-to-t from-black/60 to-transparent opacity-0 transition-opacity duration-300 group-hover:opacity-100" />
-                  <div className="absolute inset-0 flex items-center justify-center gap-3 opacity-0 transition-opacity duration-300 group-hover:opacity-100">
+                </div>
+
+                <CardContent className="p-4">
+                  <h3 className="mb-1.5 text-base font-semibold tracking-tight">
+                    {project.title}
+                  </h3>
+                  <p className="text-muted-foreground mb-3 text-sm leading-relaxed font-light">
+                    {project.description}
+                  </p>
+
+                  <div className="flex items-center justify-center gap-10">
                     <a
                       href={project.liveUrl}
                       target="_blank"
@@ -166,24 +176,6 @@ const Projects = () => {
                         <Github size={13} /> Code
                       </Button>
                     </a>
-                  </div>
-                </div>
-
-                <CardContent className="p-4">
-                  <h3 className="mb-1.5 text-base font-semibold tracking-tight">
-                    {project.title}
-                  </h3>
-                  <p className="text-muted-foreground mb-3 text-sm leading-relaxed font-light">
-                    {project.description}
-                  </p>
-                  <div className="flex flex-wrap gap-1.5">
-                    {project.tags.map((tag) => (
-                      <Badge
-                        key={tag}
-                        className="rounded-full px-2.5 py-0.5 text-[11px] font-medium">
-                        {tag}
-                      </Badge>
-                    ))}
                   </div>
                 </CardContent>
               </Card>
