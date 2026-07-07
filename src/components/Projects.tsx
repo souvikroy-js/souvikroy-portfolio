@@ -11,7 +11,7 @@ const PROJECTS = [
     description:
       "Built a Wallpaper App with user authentication and full CRUD features for wallpapers and user management, featuring a clean and responsive interface.",
     tags: ["Next.js", "TypeScript", "Prisma", "PostgreSQL", "Stripe"],
-    img: "https://images.unsplash.com/photo-1556742049-0cfed4f6a45d?w=600&q=80",
+    img: "/projectImg/img1.png",
     liveUrl: "#",
     githubUrl: "https://github.com/souvikroy-js/wallpaper-studio-app-fullstack",
   },
@@ -20,7 +20,7 @@ const PROJECTS = [
     description:
       "A full-stack Job Portal where admins manage job postings through approval workflows, and job seekers can browse and apply for jobs.",
     tags: ["React", "Node.js", "OpenAI", "Socket.io", "MongoDB"],
-    img: "https://images.unsplash.com/photo-1677442135703-1787eea5ce01?w=600&q=80",
+    img: "/projectImg/img2.png",
     liveUrl: "#",
     githubUrl: "https://github.com/souvikroy-js/job-portal",
   },
@@ -32,33 +32,6 @@ const PROJECTS = [
     img: "https://images.unsplash.com/photo-1551288049-bebda4e38f71?w=600&q=80",
     liveUrl: "#",
     githubUrl: "https://github.com/souvikroy-js/user-registration-portal",
-  },
-  {
-    title: "Blog CMS",
-    description:
-      "A headless CMS-powered blog with MDX support, tag filtering, and dark mode built on Next.js App Router.",
-    tags: ["Next.js", "MDX", "Contentlayer", "Tailwind CSS"],
-    img: "https://images.unsplash.com/photo-1499750310107-5fef28a66643?w=600&q=80",
-    liveUrl: "#",
-    githubUrl: "#",
-  },
-  {
-    title: "Task Manager",
-    description:
-      "Kanban-style task manager with drag-and-drop, labels, due dates, and team collaboration features.",
-    tags: ["React", "TypeScript", "dnd-kit", "Zustand", "Supabase"],
-    img: "https://images.unsplash.com/photo-1484480974693-6ca0a78fb36b?w=600&q=80",
-    liveUrl: "#",
-    githubUrl: "#",
-  },
-  {
-    title: "Weather App",
-    description:
-      "Clean weather dashboard with location search, 7-day forecast, and animated weather conditions.",
-    tags: ["React", "TypeScript", "OpenWeather API", "Tailwind CSS"],
-    img: "https://images.unsplash.com/photo-1504608524841-42584120d146?w=600&q=80",
-    liveUrl: "#",
-    githubUrl: "#",
   },
 ];
 
@@ -172,7 +145,7 @@ const Projects = () => {
                       <Button
                         size="sm"
                         variant="outline"
-                        className="bg-background/80 gap-1.5 rounded-full shadow-lg backdrop-blur-sm">
+                        className="bg-background/80 cursor-pointer gap-1.5 rounded-full shadow-lg backdrop-blur-sm">
                         <Github size={13} /> Code
                       </Button>
                     </a>
