@@ -17,20 +17,27 @@ Welcome to my personal portfolio!
 
 This website showcases my technical skills, projects, experience, and development journey. It represents my work, creativity, and passion for building modern web experiences.
 
-✨ Features
-🎨 Modern and clean UI
-📱 Fully responsive design
-👨‍💻 Personal introduction
-🛠️ Skills showcase
-💼 Project showcase
-📬 Contact and social links
-⚡ Smooth user experience
-🛠️ Tech Stack
-Frontend: Project technologies
-Package Manager: Bun
-Version Control: Git & GitHub⚙️ Installation & Setup
-Prerequisites
+## ✨ Features
 
+- 🎨 Modern and clean UI
+- 📱 Fully responsive design
+- 👨‍💻 Personal introduction
+- 🛠️ Skills showcase
+- 💼 Project showcase
+- 📬 Contact and social links
+- ⚡ Smooth user experience
+
+## 🛠️ Tech Stack
+
+- **Frontend:** Project technologies
+- **Package Manager:** Bun
+- **Version Control:** Git & GitHub
+
+---
+
+## ⚙️ Installation & Setup
+
+### Prerequisites
 Bun
 Install Dependencies
 bash -
