@@ -29,7 +29,7 @@ const PROJECTS = [
     description:
       "A registration portal with secure user authentication, allowing users to log in, complete registrations, and generate a unique registration number.",
     tags: ["Next.js", "Tailwind CSS", "shadcn/ui", "GitHub API"],
-    img: "https://images.unsplash.com/photo-1551288049-bebda4e38f71?w=600&q=80",
+    img: "/projectImg/img3.png",
     liveUrl: "#",
     githubUrl: "https://github.com/souvikroy-js/user-registration-portal",
   },
